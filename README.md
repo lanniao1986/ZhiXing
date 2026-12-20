@@ -211,7 +211,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 **数据去向**：所有数据保存在应用私有目录（Room / SQLite 与 SharedPreferences），不申请网络权限、不集成统计 / 广告 / 推送 SDK，不向任何第三方提供数据。卸载即清除。
 
-完整文案见 [`store/隐私政策.md`](store/隐私政策.md) 与 [`store/权限说明与审核材料.md`](store/权限说明与审核材料.md)。正式上架前，请将模板中的开发者主体与联系邮箱替换为真实信息。
+完整文案见 [`store/隐私政策.md`](store/隐私政策.md) 与 [`store/权限说明与审核材料.md`](store/权限说明与审核材料.md)。开发者：曦 · 联系邮箱：[zx_8623@163.com](mailto:zx_8623@163.com)。
 
 ## 版本
 

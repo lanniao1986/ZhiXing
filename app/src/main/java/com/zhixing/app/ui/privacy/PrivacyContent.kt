@@ -21,9 +21,9 @@ object PrivacyContent {
     const val UPDATED_AT = "2026 年 12 月 20 日"
     const val EFFECTIVE_AT = "2026 年 12 月 20 日"
 
-    /** 商店与政策中公示的开发者主体（上架前按实际主体修改） */
-    const val DEVELOPER = "知行应用开发者"
-    const val CONTACT_HINT = "请通过应用商店「知行」详情页公示的开发者联系方式与我们联系"
+    /** 商店与政策中公示的开发者主体与联系邮箱 */
+    const val DEVELOPER = "曦"
+    const val CONTACT_HINT = "请发送邮件至 zx_8623@163.com 与我们联系"
 
     val privacySections: List<PolicySection> = listOf(
         PolicySection(
