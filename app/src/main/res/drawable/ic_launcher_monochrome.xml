@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 单色主题图标（Android 13+ 图标随主题着色）：只保留小知轮廓，系统按 alpha 着色 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 小脚 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40.1,77.5 a5.4,3.2 0 1,0 10.8,0 a5.4,3.2 0 1,0 -10.8,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M57.1,77.5 a5.4,3.2 0 1,0 10.8,0 a5.4,3.2 0 1,0 -10.8,0" />
+
+    <!-- 小芽 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M53,40 L53,32 L55,32 L55,40 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,34.5 C51,28.5 44,26 41,28.5 C43,34.5 49,38 54,34.5 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,34.5 C57,28.5 64,26 67,28.5 C65,34.5 59,38 54,34.5 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,34 C50,29.5 50,24 54,21.5 C58,24 58,29.5 54,34 Z" />
+
+    <!-- 团子身体 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M31.5,58 a22.5,20 0 1,0 45,0 a22.5,20 0 1,0 -45,0" />
+</vector>

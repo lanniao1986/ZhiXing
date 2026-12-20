@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">知行</string>
+    <string name="sleep_lock_accessibility_desc">仅用于「睡眠锁」：在你主动开启睡眠锁期间拦截 HOME、返回与最近任务键，防止误触退出夜间锁定界面。不读取屏幕内容与输入文字；来电与系统紧急功能不受影响；可在系统设置中随时关闭本服务，或在锁屏页长按底部提示 3 秒并确认退出锁定。</string>
+</resources>

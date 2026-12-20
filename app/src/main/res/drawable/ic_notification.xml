@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 通知栏小图标：与 launcher 图标一致的「小知」轮廓（奶油团子 + 头顶小芽 + 镂空眼睛），纯白 alpha 供系统着色 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <group android:translateY="0.7">
+
+        <!-- 小脚 -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M9.79,20.6 m-1.4,0 a1.4,0.83 0 1,1 2.8,0 a1.4,0.83 0 1,1 -2.8,0 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M14.21,20.6 m-1.4,0 a1.4,0.83 0 1,1 2.8,0 a1.4,0.83 0 1,1 -2.8,0 Z" />
+
+        <!-- 小芽：茎 + 左右叶 + 顶叶 -->
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="1.1"
+            android:strokeLineCap="round"
+            android:pathData="M12,9.6 L12,8.4" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M12,8.89 C11.22,7.33 9.4,6.68 8.62,7.33 C9.14,8.89 10.7,9.8 12,8.89 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M12,8.89 C12.78,7.33 14.6,6.68 15.38,7.33 C14.86,8.89 13.3,9.8 12,8.89 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M12,8.76 C10.96,7.59 10.96,6.16 12,5.51 C13.04,6.16 13.04,7.59 12,8.76 Z" />
+
+        <!-- 团子身体 + 镂空眼睛（evenOdd 挖空） -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M6.15,15 a5.85,5.2 0 1,1 11.7,0 a5.85,5.2 0 1,1 -11.7,0 Z M10.05,14.35 m-0.9,0 a0.9,0.9 0 1,1 1.8,0 a0.9,0.9 0 1,1 -1.8,0 Z M13.95,14.35 m-0.9,0 a0.9,0.9 0 1,1 1.8,0 a0.9,0.9 0 1,1 -1.8,0 Z" />
+    </group>
+</vector>
